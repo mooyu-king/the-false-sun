@@ -2,4 +2,4 @@
 :HL["/_next/static/css/2742a965383f418c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"home-is-where-he-is","h":96,"c":"$Q2"}]]
-0:{"b":"OJut5bTdUjRm4KWp9UDi-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OKby6BJ3V4XYndu9rncfr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
