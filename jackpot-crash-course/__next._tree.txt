@@ -1,5 +1,5 @@
-:HL["/_next/static/css/b8f4532dfbcba6aa.css","style"]
+:HL["/_next/static/css/7aeab86e18f56ed1.css","style"]
 :HL["/_next/static/css/2742a965383f418c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"jackpot-crash-course","h":96,"c":"$Q2"}]]
-0:{"b":"wQi-03viUHDuObJ98ha-9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Z8Ft7L36UIYtf2gxPmuP1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
